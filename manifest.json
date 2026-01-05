@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Context-Flow Assistant",
+  "version": "1.0",
+  "description": "Intelligent context-aware workflow assistant.",
+  "permissions": ["activeTab", "storage"],
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"]
+  }]
+}
